@@ -1,0 +1,54 @@
+/* Reset and base styling */
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: #b32b2b; /* Red background */
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Main container */
+.container {
+  text-align: center;
+}
+
+/* Label styling */
+.label {
+  font-size: 24px;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+/* Time display styling */
+#time {
+  font-size: 48px;
+  margin-bottom: 30px;
+}
+
+/* Button styling */
+#startStop {
+  background-color: #f8d46c;
+  border: none;
+  border-radius: 50px;
+  padding: 20px 40px;
+  font-size: 18px;
+  color: #333;
+  box-shadow: 5px 5px 0 #00000030;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+#startStop:hover {
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+  position: absolute;
+  bottom: 10px;
+  font-size: 12px;
+}
